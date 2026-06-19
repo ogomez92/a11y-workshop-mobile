@@ -1,0 +1,22 @@
+# ---- Android ----
+android/.gradle/
+android/build/
+android/app/build/
+android/captures/
+android/local.properties        # machine-specific (sdk.dir) — never commit
+android/.idea/
+android/*.iml
+android/.kotlin/
+
+# ---- iOS / Xcode ----
+iOS/build/
+iOS/DerivedData/
+iOS/.vs/
+iOS/*.xcuserstate
+iOS/**/xcuserdata/
+iOS/**/*.xcuserdatad/
+
+# ---- OS / editor junk ----
+.DS_Store
+Thumbs.db
+*.swp

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- A bare no-action-bar theme. The real theming is provided by
+         A11yWorkshopTheme (Material 3) inside Compose. -->
+    <style name="Theme.A11yWorkshop" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>
