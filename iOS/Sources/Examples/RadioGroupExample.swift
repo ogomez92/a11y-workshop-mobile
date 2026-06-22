@@ -52,7 +52,7 @@ struct RadioGroupInaccessible: View {
             ForEach(ShippingMethod.allCases) { option in
                 HStack {
                     Image(systemName: option == method ? "largecircle.fill.circle" : "circle")
-                        .foregroundStyle(option == method ? .tint : .secondary)
+                        .foregroundStyle(option == method ? AnyShapeStyle(.tint) : AnyShapeStyle(.secondary))
                     Text(option.label)
                     Spacer()
                 }
